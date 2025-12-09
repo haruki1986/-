@@ -1,0 +1,5 @@
+{
+  "name": "事務局予約システム",
+  "description": "委員会名のみで手軽に日程を確保できる、シンプルなカレンダー予約システムです。",
+  "requestFramePermissions": []
+}
